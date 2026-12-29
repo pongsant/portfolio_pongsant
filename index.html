@@ -52,10 +52,11 @@
     </script>
     <meta
       name="description"
-      content="A one-page portfolio landing page with a white point-cloud hero, a centered Portfolio title, and simple navigation."
+      content="Design portfolio featuring interactive art, selected website designs, photography and visual work."
     >
-    <link rel="stylesheet" href="styles.css?v=20261228c">
+    <link rel="stylesheet" href="styles.css?v=20261228g">
     <script src="script.js?v=20260427l" defer></script>
+    <script src="website-selection.js?v=20261228a" defer></script>
   </head>
   <body class="page-home">
     <header class="site-header">
@@ -72,61 +73,31 @@
         <canvas class="hero__canvas" id="particle-canvas" aria-hidden="true"></canvas>
       </section>
 
-      <section class="feature-project" id="section-filial-project" aria-label="Filial Project">
-        <div class="feature-project__inner">
-          <img
-            class="feature-project__logo"
-            src="filialproject/final%20logo%201.png"
-            alt="Filial Project"
-          >
-
-          <article class="feature-project__text-block feature-project__text-block--about">
-            <h2 class="feature-project__heading">About Filial Project</h2>
-            <p class="feature-project__copy">
-              Filial Project is a clothing brand I started with friends, focused on minimal design, strong identity,
-              and thoughtful presentation across both fashion and digital platforms.
-            </p>
-          </article>
-
-          <div class="feature-project__media">
-            <video
-              class="feature-project__video"
-              autoplay
-              loop
-              muted
-              playsinline
-              preload="auto"
-            >
-              <source src="filialproject/filial%20web%20test%201.mov" type="video/quicktime">
-              Your browser does not support the video tag.
+      <section class="website-selection" id="section-websites" data-website-selection aria-labelledby="website-selection-title" aria-roledescription="carousel">
+        <h2 class="website-selection__heading" id="website-selection-title">Website Design</h2>
+        <div class="website-selection__stage">
+          <a class="website-selection__slide" data-website-slide data-position="center" href="filialproject.html" aria-label="View Filial Project project" aria-current="true">
+            <video muted loop playsinline autoplay preload="metadata" poster="interactive-work/website-previews/filial-project.jpg" aria-label="Filial Project website preview">
+              <source src="interactive-work/website-previews/filial-project.mp4" type="video/mp4">
             </video>
-          </div>
-
-          <article class="feature-project__text-block feature-project__text-block--prototype">
-            <h2 class="feature-project__heading">Interactive Website Prototype</h2>
-            <p class="feature-project__copy">
-              Designed and coded independently using HTML, CSS, and JavaScript. Developed as a functional brand
-              prototype exploring digital fashion presentation and interactive storytelling. LLM-assisted workflow
-              was used to optimize iteration and debugging while maintaining full creative and technical direction.
-            </p>
-          </article>
-
-          <div class="feature-project__actions">
-            <a
-              class="feature-project__button"
-              href="filialproject.html"
-            >
-              More
-            </a>
-            <a
-              class="feature-project__button"
-              href="https://pongsant.github.io/filial-project-web-test/gate.html?next=index.html"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Explore Now
-            </a>
-          </div>
+          </a>
+          <a class="website-selection__slide" data-website-slide data-position="next" href="interactive-work/poom-dhararag/" aria-label="View Poom Dhararag project" tabindex="-1" aria-hidden="true">
+            <video muted loop playsinline preload="none" poster="interactive-work/website-previews/poom-dhararag.jpg" aria-label="Poom Dhararag website preview">
+              <source src="interactive-work/website-previews/poom-dhararag.mp4" type="video/mp4">
+            </video>
+          </a>
+          <a class="website-selection__slide" data-website-slide data-position="previous" href="interactive-work/botanbeauty/" aria-label="View botanbeauty project" tabindex="-1" aria-hidden="true">
+            <video muted loop playsinline preload="none" poster="interactive-work/website-previews/botanbeauty.jpg" aria-label="botanbeauty website preview">
+              <source src="interactive-work/website-previews/botanbeauty.mp4" type="video/mp4">
+            </video>
+          </a>
+          <button class="website-selection__arrow website-selection__arrow--previous" type="button" data-website-previous aria-label="Previous website">←</button>
+          <button class="website-selection__arrow website-selection__arrow--next" type="button" data-website-next aria-label="Next website">→</button>
+        </div>
+        <div class="website-selection__caption" aria-live="polite" aria-atomic="true">
+          <span data-website-count>01 / 03</span>
+          <a href="filialproject.html" data-website-title>Filial Project ↗</a>
+          <span>Website design</span>
         </div>
       </section>
 
