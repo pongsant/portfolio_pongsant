@@ -5,12 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Interactive and Website Design</title>
     <meta name="description" content="Interactive projects and website design by Poom Dhararag, including a photography portfolio and botanbeauty.">
-    <link rel="stylesheet" href="../styles.css?v=20261228e">
-    <script src="../script.js?v=20260529f" defer></script>
+    <link rel="stylesheet" href="../styles.css?v=20261228h">
+    <script src="../script.js?v=20261228h" defer></script>
+    <script src="../site-navigation.js?v=20261228a" defer></script>
   </head>
-  <body class="page-interactive-archive">
-    <header class="site-header">
+  <body class="page-interactive-archive is-interactive-work-open" data-interactive-always-open>
+    <header class="site-header site-header--page-navigation">
+      <div class="site-header__leading">
+        <a class="site-header__back" href="../my-work/index.html" data-site-back="history" aria-label="Go back to the previous page" title="Go back">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 5-7 7 7 7M5 12h14"/></svg>
+        </a>
       <a class="site-header__brand" href="../">PORTFOLIO</a>
+      </div>
       <h1 class="site-header__section-title" id="interactive-work-title">INTERACTIVE AND WEBSITE DESIGN</h1>
       <nav class="site-nav" aria-label="Primary">
         <a href="../">HOME</a>
@@ -33,25 +39,7 @@
         </div>
 
         <canvas class="interactive-live-bg" data-interactive-live-bg aria-hidden="true"></canvas>
-        <canvas class="interactive-live-face-layer" data-interactive-face-layer aria-hidden="true"></canvas>
-        <video class="interactive-face-mode__video" data-interactive-face-mode-video playsinline muted aria-hidden="true"></video>
-
-        <div class="interactive-work-gate" data-interactive-work-gate role="button" tabindex="0" aria-label="Open interactive and website design projects">
-          <button class="interactive-work-gate__audio-toggle" type="button" data-interactive-camera-toggle aria-pressed="false" aria-label="Open camera for face tracking">
-            CAMERA
-          </button>
-          <video class="interactive-work-gate__camera-preview" data-interactive-camera-preview playsinline muted aria-hidden="true"></video>
-          <span class="interactive-work-gate__beacon" aria-hidden="true"></span>
-        </div>
-
         <div class="photo-poster__top">
-          <div class="interactive-work-toolbar">
-            <a class="page-back" href="../my-work/index.html">Back to Work Topics</a>
-            <button class="interactive-work-face-toggle" type="button" data-interactive-face-mode-toggle aria-pressed="false" aria-label="Enable face mode">
-              FACE MODE
-            </button>
-          </div>
-
           <div class="photo-poster__strip" id="projects" aria-label="Interactive and website design projects">
             <a class="photo-poster__item" href="./p5.js-work/" data-interactive-hue="214" data-interactive-preview="./p5.js-work/Screen%20Recording%202026-03-27%20at%2001.01.20.mov">
               <div class="photo-poster__item-media">

@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Photo</title>
     <meta name="description" content="Selected digital and film photography.">
-    <link rel="stylesheet" href="../styles.css?v=20260601n">
-    <script src="../script.js?v=20260529o" defer></script>
+    <link rel="stylesheet" href="../styles.css?v=20261228h">
+    <script src="../script.js?v=20261228h" defer></script>
     <style>
       .page-photo-index {
         background: #ffffff;
@@ -215,10 +215,16 @@
         }
       }
     </style>
+    <script src="../site-navigation.js?v=20261228a" defer></script>
   </head>
   <body class="page-photo-archive page-photo-index">
-    <header class="site-header">
+    <header class="site-header site-header--page-navigation">
+      <div class="site-header__leading">
+        <a class="site-header__back" href="../my-work/" data-site-back="history" aria-label="Go back to the previous page" title="Go back">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 5-7 7 7 7M5 12h14"/></svg>
+        </a>
       <a class="site-header__brand" href="../">PORTFOLIO</a>
+      </div>
       <h1 class="site-header__section-title">PHOTOS</h1>
       <nav class="site-nav" aria-label="Primary">
         <a href="../">HOME</a>
@@ -230,7 +236,6 @@
     <main class="photo-index">
       <section class="photo-index-section" aria-labelledby="digital-title">
         <div class="photo-index-section__topline">
-          <a class="photo-index-section__back" href="../my-work/" aria-label="Back to work topics">←</a>
           <span>Digital Photos</span>
         </div>
 

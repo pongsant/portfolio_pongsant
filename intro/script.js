@@ -2,6 +2,7 @@ const INTRO_LINES = ["PONGSANT", "CHINTANAPAKDEE"];
 const MOTION_DAMPING = 0.15;
 const INTRO_SEEN_KEY = "portfolioIntroSeen";
 const INTRO_TRANSITION_KEY = "portfolioIntroTransition";
+const AUTO_ENTER_DELAY = 5000;
 const WELCOME_REVEAL_DELAY = 360;
 const FLASH_IMPACT_DELAY = 1220;
 const WELCOME_TO_HOME_DELAY = 2050;
@@ -51,6 +52,7 @@ if (introStage && introName && introLineTop && introLineBottom) {
   let welcomeRevealTimer = 0;
   let flashImpactTimer = 0;
   let navigationTimer = 0;
+  let autoEnterTimer = 0;
 
   const introContext = introCanvas?.getContext("2d");
   const backdropState = {
@@ -507,6 +509,10 @@ if (introStage && introName && introLineTop && introLineBottom) {
   }
 
   function clearTransitionTimers() {
+    if (autoEnterTimer) {
+      window.clearTimeout(autoEnterTimer);
+      autoEnterTimer = 0;
+    }
     if (welcomeRevealTimer) {
       window.clearTimeout(welcomeRevealTimer);
       welcomeRevealTimer = 0;
@@ -649,6 +655,8 @@ if (introStage && introName && introLineTop && introLineBottom) {
       startWelcomeTransition();
     }
   });
+
+  autoEnterTimer = window.setTimeout(startWelcomeTransition, AUTO_ENTER_DELAY);
 
   window.addEventListener("beforeunload", () => {
     clearTransitionTimers();

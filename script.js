@@ -11475,6 +11475,9 @@ function initInteractiveWorkLiveSync() {
   }
 
   function closeInteractiveWorks() {
+    if (bodyElement?.hasAttribute("data-interactive-always-open")) {
+      return;
+    }
     if (!bodyElement || !state.isOpen) {
       return;
     }
