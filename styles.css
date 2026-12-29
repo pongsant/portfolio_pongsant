@@ -9633,3 +9633,14 @@ body.page-graphic-design-archive.is-graphic-archive-leaving .graphic-archive-cen
   }
   .site-header__back { width: 36px; height: 36px; }
 }
+
+.website-selection__heading a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.website-selection__heading a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 0.04em;
+  text-underline-offset: 0.12em;
+}
